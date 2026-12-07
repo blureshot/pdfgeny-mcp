@@ -1,0 +1,14 @@
+{
+  "name": "pdfgeny-mcp",
+  "version": "1.0.0",
+  "description": "PDFGeny PDF generation MCP server: create PDFs from HTML, URLs and invoice, receipt or certificate templates in Claude, Cursor, VS Code and other MCP clients.",
+  "mcpName": "com.pdfgeny/pdf-generation",
+  "bin": { "pdfgeny-mcp": "bin/pdfgeny-mcp.js" },
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "dependencies": { "mcp-remote": "^0.17.4" },
+  "keywords": ["mcp", "model-context-protocol", "pdf", "pdf-generation", "html-to-pdf", "invoice", "pdfgeny"],
+  "homepage": "https://pdfgeny.com/mcp/",
+  "repository": { "type": "git", "url": "git+https://github.com/blureshot/pdfgeny-mcp.git" },
+  "license": "MIT"
+}

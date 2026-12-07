@@ -1,0 +1,33 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.pdfgeny/pdf-generation",
+  "title": "PDFGeny PDF Generation",
+  "description": "Generate PDFs from HTML, URLs or 40 templates (invoice, receipt, quote). Agents sign up by code.",
+  "version": "1.0.0",
+  "websiteUrl": "https://pdfgeny.com/mcp/",
+  "icons": [
+    {
+      "src": "https://pdfgeny.com/static/site/img/logo-mark-512.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://pdfgeny.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional: Bearer <PDFGeny API key>. Without it, use create_account and confirm_account to get a key.",
+          "isRequired": false,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/blureshot/pdfgeny-mcp",
+    "source": "github"
+  }
+}
