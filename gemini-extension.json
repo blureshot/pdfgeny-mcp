@@ -1,0 +1,10 @@
+{
+  "name": "pdfgeny",
+  "description": "PDFGeny: render HTML, URLs and invoice, receipt and certificate templates to PDF.",
+  "version": "1.0.0",
+  "mcpServers": {
+    "pdfgeny": {
+      "httpUrl": "https://pdfgeny.com/mcp"
+    }
+  }
+}
