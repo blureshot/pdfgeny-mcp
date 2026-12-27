@@ -1,5 +1,7 @@
 # PDFGeny MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-blureshot-pdfgeny-mcp-cb1d0b64/badge.svg)](https://www.tensorblock.co/mcp/servers/github-blureshot-pdfgeny-mcp-cb1d0b64)
+
 Generate PDFs from Claude, Cursor, VS Code, OpenCode, Codex or any other MCP client. [PDFGeny](https://pdfgeny.com) turns HTML, a public URL or one of 40 business document templates (invoice, receipt, quote, purchase order, certificate, timesheet, letters and more) filled with JSON data into a finished PDF and returns a download link.
 
 - **Remote endpoint (Streamable HTTP):** `https://pdfgeny.com/mcp`
